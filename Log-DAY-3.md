@@ -31,7 +31,7 @@ Personally I really admire node-based softwares like HoudiniFX, Unreal, Maya's n
 
 **[4:50 PM]** Program Structure Concept:
   > - Build Test: 
-    >  <img src=".markdown.images/20200711_structure_diagram1.png"/>
+    >  <img src="https://raw.githubusercontent.com/JunruTao/Udacity.Cpp.Capstone.Project/master/.markdown.images/20200711_structure_diagram1.png"/>
 
 In the main entry, the program should stay very clean, context initiation following a common running while loop: `process device input` &rarr; `Update(Tele-Graph Panel & Tall-viewport2D)` &rarr; `render viewports`. The key concept in terms of displaying and interacting with the viewport2D and node-graph panel(`TeleGraph`) is setting a local-world space which has it own (0,0) origin and panning will be applied on top of that translating it into view(pixel) space of the screen.
 
