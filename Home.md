@@ -5,5 +5,5 @@
 ### :bookmark_tabs: The full development Logs
 | Sun | Mon | Tue | Wed | Thu | Fri | Sat |
 | --- | --- | --- | --- | --- | --- | --- |
-||| | |:triangular_flag_on_post: [20/7/9](https://github.com/JunruTao/Udacity.Cpp.Capstone.Project/wiki/Log---DAY-1) | :heavy_check_mark:[20/7/10](https://github.com/JunruTao/Udacity.Cpp.Capstone.Project/wiki/Log---DAY-2) | :heavy_check_mark:[20/7/11]() |
+||| | |:triangular_flag_on_post: [20/7/9](https://github.com/JunruTao/Udacity.Cpp.Capstone.Project/wiki/Log-DAY-1) | :heavy_check_mark:[20/7/10](https://github.com/JunruTao/Udacity.Cpp.Capstone.Project/wiki/Log---DAY-2) | :heavy_check_mark:[20/7/11]() |
 |  [20/7/12]() |  [20/7/13]() |[20/7/14]() |[20/7/15]() |[20/7/16]() | [20/7/17]()|[20/7/18]() |
