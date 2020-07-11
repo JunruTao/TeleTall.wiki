@@ -28,3 +28,12 @@ Personally I really admire node-based softwares like HoudiniFX, Unreal, Maya's n
   > and nevermind, my name is Tao, that's all
 
   For this project, my strategy is building the structure very carefully. Make things more generic and abstract(`virtual`&`Template` classes) as possible. So every stages should be tested and use small prototypes to debug the logic. As the same time, enhance the performance using memory management and concurrencies.
+
+**[4:50 PM]** Program Structure Concept:
+  > - Build Test: 
+    >  <img src=".markdown.images/20200711_structure_diagram1.png"/>
+
+In the main entry, the program should stay very clean, context initiation following a common running while loop: `process device input` &rarr; `Update(Tele-Graph Panel & Tall-viewport2D)` &rarr; `render viewports`. The key concept in terms of displaying and interacting with the viewport2D and node-graph panel(`TeleGraph`) is setting a local-world space which has it own (0,0) origin and panning will be applied on top of that translating it into view(pixel) space of the screen.
+
+In terms of the `TeleNodes`, the hierarchy is shown in the diagram above. the key functionalities are `storing data` `pass data` `recieve data` `process data` and nodes will be drawn on the screen and the data that stored on the current seleted node will be send to Viewport2D(`Tall`) to display.
+
