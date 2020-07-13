@@ -7,7 +7,7 @@
 * Interatively drawing and changing the size of 2 viewpanels (`TelePad` & `Tallwindow`)
 * Added changing cursor. (double arrow and cross)
 > - Diagram of Program Structure:
-    >  <img src=".markdown.images/20200712_teletall_ui_slider_test.gif"/>
+    >  <img src="https://raw.githubusercontent.com/JunruTao/Udacity.Cpp.Capstone.Project/master/.markdown.images/20200712_teletall_ui_slider_test.gif"/>
 
 
 | | Other Findings with SDL |
