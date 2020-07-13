@@ -8,6 +8,12 @@
 * **SDL2** >= 2.0
   * All installation instructions can be found [here](https://wiki.libsdl.org/Installation)
   * Note that for Linux, an `apt` or `apt-get` installation is preferred to building from source.
+* **SDL2_image** >= 2.0
+  * All installation instructions can be found [here](https://www.libsdl.org/projects/SDL_image/)
+  * Note that for Linux, an `apt` or `apt-get` installation is preferred to building from source.
+* **SDL2_ttf** >= 2.0
+  * All installation instructions can be found [here](https://www.libsdl.org/projects/SDL_ttf/)
+  * Note that for Linux, an `apt` or `apt-get` installation is preferred to building from source.
 * **gcc/g++** >= 5.4
   * Linux: gcc / g++ is installed by default on most Linux distros
   * Mac: same deal as make - [install Xcode command line tools](https://developer.apple.com/xcode/features/)
@@ -28,9 +34,9 @@
 
   | list |     Code Needed to Adjust              |    to  | Changed           |
   | :---  | ------------------------------------- | ---    | ----              |
-  |  1.  | Change all the `#include <SDL2/SDL.h>`| &rarr; | `#include <SDL.h>`|
+  |  1.  | Change all the `#include <SDL2/...>`| &rarr; | `#include <SDL.h>` or so|
   | 2.*  | You might have to change `#include <pthread.h>` | &rarr; | `#include <thread>` |
-  |  3.  | In<ins>`CMakeLists.txt`</ins> delete last few **-flags** in the last line | &rarr; | <s>`-lmingw32 -lSDL2main -lSDL2...`</s> | 
+  |  3.*  | In<ins>`CMakeLists.txt`</ins> might need to delete last few **-flags** in the last line | &rarr; | <s>`-lmingw32 -lSDL2main -lSDL2...`</s> | 
 * **Windows:**
   1. Clone this repo.
   2. Make a build directory in the top level directory: `mkdir build` then `cd build`, two commands
