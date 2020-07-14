@@ -1,4 +1,6 @@
 #  TeleTall 
+This a repo for my Capstone project in the [Udacity C++ Nanodegree Program](https://www.udacity.com/course/c-plus-plus-nanodegree--nd213). The Capstone Project is a chance to integrate what I've learned throughout this program. 
+
 
 ### :key: [Dependencies for Running Locally](https://github.com/JunruTao/Udacity.Cpp.Capstone.Project/wiki#red_circle-dependencies-for-running-locally)
 ### :key: [Basic Build Instructions](https://github.com/JunruTao/Udacity.Cpp.Capstone.Project/wiki#large_blue_circle-basic-build-instructions)
