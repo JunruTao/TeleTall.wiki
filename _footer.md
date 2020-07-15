@@ -32,11 +32,12 @@
   **<strong><em>! Important:</strong></em>** 
   * <ins>Because the environment that this project was developed was based in Window OS, therefore if you are building on Lunix System, Plese make sure you do the following things with the **source code**:</ins>
 
-  | list |     Code Needed to Adjust              |    to  | Changed           |
+    | list |     Code Needed to Adjust              |    to  | Changed           |
   | :---  | ------------------------------------- | ---    | ----              |
   |  1.  | Change all the `#include <SDL2/...>`| &rarr; | `#include <SDL.h>` or so|
-  | 2.*  | You might have to change `#include <pthread.h>` | &rarr; | `#include <thread>` |
-  |  3.*  | In<ins>`CMakeLists.txt`</ins> might need to delete last few **-flags** in the last line | &rarr; | <s>`-lmingw32 -lSDL2main -lSDL2...`</s> | 
+  | 2.  | in `main.cpp` change line 1 : `#define _WINUSER_ `<s>`1`</s> | &rarr; | `#define _WINUSER_ 0` | 
+
+
 * **Windows:**
   1. Clone this repo.
   2. Make a build directory in the top level directory: `mkdir build` then `cd build`, two commands
