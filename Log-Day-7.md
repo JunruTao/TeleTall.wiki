@@ -16,6 +16,8 @@ luckly, I found this [meganz/mingw-std-threads](https://github.com/meganz/mingw-
 4. instread of `#include <thread>` , include `<mingw.thread.h>`!
 5. I used some macros to help me build on different systems, like this:
 <img src="https://raw.githubusercontent.com/JunruTao/Udacity.Cpp.Capstone.Project/master/.markdown.images/20200715thread_solve2.png"> 
+
+
 **so the first 4 lines should be and only be in main.cpp.**
 
 That's it. I recompiled and added a thread sleep function. It worked!!
