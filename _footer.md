@@ -35,7 +35,7 @@
   | list |     Code Needed to Adjust              |    to  | Changed           |
   | :---  | ------------------------------------- | ---    | ----              |
   |  1.  | Change all the `#include <SDL2/...>`| &rarr; | `#include <SDL.h>` or so|
-  | 2.  | in `main.cpp` change line 1 : `#define _WINUSER_ `<s>`1`</s> | &rarr; | `#define _WINUSER_ 0` | 
+  | 2.  | change all `#define _WINUSER_ `<s>`1`</s> | &rarr; | `#define _WINUSER_ 0` | 
 
 
 * **Windows:**
