@@ -12,7 +12,7 @@ This a repo for my Capstone project in the [Udacity C++ Nanodegree Program](http
 | Sun | Mon | Tue | Wed | Thu | Fri | Sat |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 |    |   |    |     |:ballot_box_with_check: [20/7/9](https://github.com/JunruTao/Udacity.Cpp.Capstone.Project/wiki/Log-DAY-1) | :ballot_box_with_check: [20/7/10](https://github.com/JunruTao/Udacity.Cpp.Capstone.Project/wiki/Log---DAY-2) | :ballot_box_with_check:[20/7/11](https://github.com/JunruTao/Udacity.Cpp.Capstone.Project/wiki/Log--DAY-3) |
-|  :ballot_box_with_check: [20/7/12](https://github.com/JunruTao/Udacity.Cpp.Capstone.Project/wiki/Log-DAY-4) | :ballot_box_with_check:[20/7/13](https://github.com/JunruTao/Udacity.Cpp.Capstone.Project/wiki/Log-DAY-5) |:ballot_box_with_check: [20/7/14](https://github.com/JunruTao/Udacity.Cpp.Capstone.Project/wiki/Log-Day-6) |[20/7/15]() |[20/7/16]() | [20/7/17]()|[20/7/18]() |
+|  :ballot_box_with_check: [20/7/12](https://github.com/JunruTao/Udacity.Cpp.Capstone.Project/wiki/Log-DAY-4) | :ballot_box_with_check:[20/7/13](https://github.com/JunruTao/Udacity.Cpp.Capstone.Project/wiki/Log-DAY-5) |:ballot_box_with_check: [20/7/14](https://github.com/JunruTao/Udacity.Cpp.Capstone.Project/wiki/Log-Day-6) |:ballot_box_with_check:[20/7/15](https://github.com/JunruTao/Udacity.Cpp.Capstone.Project/wiki/Log-Day-7) |[20/7/16]() | [20/7/17]()|[20/7/18]() |
 
 
 
