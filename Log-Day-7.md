@@ -15,7 +15,7 @@ luckly, I found this [meganz/mingw-std-threads](https://github.com/meganz/mingw-
 3. add `#define _WIN32_WINNT 0x0601 #define _WINUSER_` there macros depends on you windows version. you can put Vista or higher, doesnt matter really
 4. instread of `#include <thread>` , include `<mingw.thread.h>`!
 5. I used some macros to help me build on different systems, like this:
-<img src=".markdown.images/20200715thread_solve2.png"> 
+<img src="https://raw.githubusercontent.com/JunruTao/Udacity.Cpp.Capstone.Project/master/.markdown.images/20200715thread_solve2.png"> 
 **so the first 4 lines should be and only be in main.cpp.**
 
 That's it. I recompiled and added a thread sleep function. It worked!!
