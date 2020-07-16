@@ -24,10 +24,9 @@ Successfully built on Linux, by chaning few things
 **[10:14 AM] Fixed Small bug on grid drawing** 
 The draw grid conditions should all be `>=` and `<=`.
 
-
 **[2:35 AM] Update:** New Feature: **"Button"**, **"CAD like Cursor cross"**
 > Build Test:
-> <img src=".markdown.images/20200715_2added_menu_and_text.png"/>
+> <img src="https://raw.githubusercontent.com/JunruTao/Udacity.Cpp.Capstone.Project/master/.markdown.images/20200715_2added_menu_and_text.png"/>
 
 This task seems answered my previous doubts with `Telecontroller`object's necessity. It is very necessary. The controller parses all the events and pass around and got accessed to all units! easy to read. 
 
@@ -55,7 +54,7 @@ luckly, I found this [meganz/mingw-std-threads](https://github.com/meganz/mingw-
 3. add `#define _WIN32_WINNT 0x0601 #define _WINUSER_` there macros depends on you windows version. you can put Vista or higher, doesnt matter really
 4. instread of `#include <thread>` , include `<mingw.thread.h>`!
 5. I used some macros to help me build on different systems, like this:
-<img src=".markdown.images/20200715thread_solve2.png"> 
+<img src="https://raw.githubusercontent.com/JunruTao/Udacity.Cpp.Capstone.Project/master/.markdown.images/20200715thread_solve2.png"> 
 **define winuser macros should change to 0**
 
 That's it. I recompiled and added a thread sleep function. It worked!!
