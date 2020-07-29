@@ -6,8 +6,22 @@ This a repo for my Capstone project in the [Udacity C++ Nanodegree Program](http
 ****
 
 ### :link: [Dependencies for Running Locally](https://github.com/JunruTao/Udacity.Cpp.Capstone.Project/wiki/Dependencies-for-Running-Locally)
-### :link: [Basic Build Instructions]()
-### :link: [User's Program Guide]()
+### :link: [Basic Build Instructions](https://github.com/JunruTao/Udacity.Cpp.Capstone.Project/wiki/Basic-Build-Instructions)
+### :link: [How to Use? User's Guide](https://github.com/JunruTao/Udacity.Cpp.Capstone.Project/wiki/How-to-User%3F-User's-Guide)
+***
+
+### :white_circle: License
+
+|:key: _[Copyright ©Junru Tao 2020 License ](https://github.com/JunruTao/Udacity.Cpp.Capstone.Project/blob/master/LICENSE)_|
+| ---|
+
+----------------------------------------------------------------
+
+### :white_circle: Releases
+* [32bit win TeleTall Beta Version -v0.2.4](https://github.com/JunruTao/Udacity.Cpp.Capstone.Project/releases/tag/v0.2.4)
+* [32bit win TeleTall Beta Version -v0.2.0](https://github.com/JunruTao/Udacity.Cpp.Capstone.Project/releases/tag/v0.2)
+* [32bit win TeleTall Beta Version -v0.1.0](https://github.com/JunruTao/Udacity.Cpp.Capstone.Project/releases/tag/v0.1)
+
 
 *****
 ### :bookmark_tabs: [The full development Logs (readme.md)](https://github.com/JunruTao/Udacity.Cpp.Capstone.Project#black_circleproduction-logs)
