@@ -5,7 +5,7 @@ This a repo for my Capstone project in the [Udacity C++ Nanodegree Program](http
   |---|
 ****
 
-### :link: [Dependencies for Running Locally]()
+### :link: [Dependencies for Running Locally](https://github.com/JunruTao/Udacity.Cpp.Capstone.Project/wiki/Dependencies-for-Running-Locally)
 ### :link: [Basic Build Instructions]()
 ### :link: [User's Program Guide]()
 
