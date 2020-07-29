@@ -1,8 +1,6 @@
 #  TeleTall 
 This a repo for my Capstone project in the [Udacity C++ Nanodegree Program](https://www.udacity.com/course/c-plus-plus-nanodegree--nd213). The Capstone Project is a chance to integrate what I've learned throughout this program. 
-* :pushpin:**Capstone Option:** :one: + :two:
-  * <sup>The type:</sup> 
-  
+* :pushpin: *Teletall is*
   |_**A simple node-based procedural 2D modelling application**_|
   |---|
 ****
