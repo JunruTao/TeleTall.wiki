@@ -1,10 +1,15 @@
 #  TeleTall 
 This a repo for my Capstone project in the [Udacity C++ Nanodegree Program](https://www.udacity.com/course/c-plus-plus-nanodegree--nd213). The Capstone Project is a chance to integrate what I've learned throughout this program. 
-
+* :pushpin:**Capstone Option:** :one: + :two:
+  * <sup>The type:</sup> 
+  
+  |_**A simple node-based procedural 2D modelling application**_|
+  |---|
 ****
 
-### :link: [Dependencies for Running Locally](https://github.com/JunruTao/Udacity.Cpp.Capstone.Project/wiki#red_circle-dependencies-for-running-locally)
-### :link: [Basic Build Instructions](https://github.com/JunruTao/Udacity.Cpp.Capstone.Project/wiki#large_blue_circle-basic-build-instructions)
+### :link: [Dependencies for Running Locally]()
+### :link: [Basic Build Instructions]()
+### :link: [User's Program Guide]()
 
 *****
 ### :bookmark_tabs: [The full development Logs (readme.md)](https://github.com/JunruTao/Udacity.Cpp.Capstone.Project#black_circleproduction-logs)
